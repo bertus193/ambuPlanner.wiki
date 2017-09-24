@@ -1,6 +1,11 @@
 AmbuPlanner
 ================
 
+1. [Descripción](#1-descripci%C3%B3n)
+2. [Herramientas utilizadas:](#2-herramientas-utilizadas)
+3. [Funcionalidades.](#3-funcionalidades)
+4. [Patrones utilizados.](#4-patrones-utilizados)
+
 ## 1. Descripción
 
 AmbuPlanner es un sistema creado para mejorar el sistema de comunicación de ambulancias para poder realizar rutas en el menor tiempo posible. 
@@ -43,4 +48,5 @@ FrontEnd:
 
 - Singleton: Al utilizar una `app` global en el proyecto solo es necesario ser instanciada una vez.
 - Factoría: `AbstractNode` permite diversos tipos de nodos.
+
 
