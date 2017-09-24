@@ -38,6 +38,10 @@ FrontEnd:
 - El cálculo de la ruta tiene en cuenta cualquier tipo de obstáculo: ambulancias, hospitales, paredes o cualquier otro.
 - Algoritmo de búsqueda: A*
 - El mapa puede puede tener tamaño variable.
+![screen shot 2017-09-24 at 20 24 41](https://user-images.githubusercontent.com/22213393/30785438-fb0867bc-a166-11e7-9290-b9f679f959e7.png)
+
+![screen shot 2017-09-24 at 20 24 38](https://user-images.githubusercontent.com/22213393/30785439-fb156d9a-a166-11e7-88d0-d3788c394157.png)
+
 - Es posible mover cualquier ambulancia al mismo tiempo.
 - Se diferencia el paso de encontrar un nuevo paciente y enviar una ambulancia a dicha posición (Al llamar a una ambulancia no es envíada en el mismo instante).
 - El `backend` hará todas las operaciones.
