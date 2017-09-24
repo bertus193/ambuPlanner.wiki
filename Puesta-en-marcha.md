@@ -1,20 +1,22 @@
 Para la puesta en marcha se necesitará:
 
-##  1.  Arrancar el servidor `Spring Boot` ejecutando `AmbuPlannerController`
+##  1.  Arrancar el servidor.
 
+Para arrancar el servidor es necesario ejecutar `AmbuPlannerController`
 ```
 ./path/ambuPlanner/src/com.example.ambuplaner/controllers/AmbuPlannerController
 ```
 
-## 2.  Iniciar cliente `Angular-Client` desde la carpeta `client`
+## 2.  Iniciar cliente.
 
 ```
 $ cd client
 $ ng serve
 ```
 
-## 3. Configurar el array de nodos y notificaciones
+## 3. Configurar el array de nodos y notificaciones.
 
+Dichas variables se pueden encontrar en:
 ```
 ./path/ambuPlanner/src/com.example.ambuplaner/controllers/App -> initApp()
 ```
