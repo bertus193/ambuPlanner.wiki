@@ -14,14 +14,10 @@ $ cd client
 $ ng serve
 ```
 
-## 3. Configurar el array de nodos y notificaciones.
+## Ejemplo de funcionamiento.
 
-Dichas variables se pueden encontrar en:
-```
-./path/ambuPlanner/src/com.example.ambuplaner/controllers/App -> initApp()
-```
 
-Un ejemplo sería:
+Un ejemplo para ejecutar la aplicación sería el siguiente:
 
 Nodos:
 ```
