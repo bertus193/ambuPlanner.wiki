@@ -46,7 +46,10 @@ FrontEnd:
 - Se diferencia el paso de encontrar un nuevo paciente y enviar una ambulancia a dicha posición (Al llamar a una ambulancia no es envíada en el mismo instante).
 - El `backend` hará todas las operaciones.
 - El `frontend` se encargará de renderizar los mapas.
-
+- Notificaciones de error en el cliente, introduciendo valores vacíos o que no posean formato JSON.
+- SPA.
+- El cliente no requiere cambiar de ruta en el navegador.
+- Los mapas son generados a partir del valor introducido en el cliente.
 
 ## 4. Patrones utilizados.
 
