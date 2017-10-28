@@ -4,7 +4,7 @@ Para la puesta en marcha se necesitará:
 
 Para arrancar el servidor es necesario ejecutar `AmbuPlannerController`
 ```
-./path/ambuPlanner/src/com.example.ambuplaner/controllers/AmbuPlannerController
+$ mvn spring-boot:run
 ```
 
 ## 2.  Iniciar cliente.
